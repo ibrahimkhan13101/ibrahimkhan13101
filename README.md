@@ -1,6 +1,6 @@
 <div align="center">
 
-![Developer banner](banner.png)
+
 
 # Hi, I'm Muhammad Ibrahim Khan 👋
 
