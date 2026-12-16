@@ -62,12 +62,6 @@ A Python-based account and student-management learning project.
 
 Visit my [GitHub profile](https://github.com/ibrahimkhan13101) to see any achievements I've earned.
 
-## 🐍 Contribution Activity
-
-![Contribution snake animation](https://raw.githubusercontent.com/ibrahimkhan13101/ibrahimkhan13101/output/github-contribution-grid-snake.svg)
-
-*The animation will appear after the included GitHub Actions workflow runs successfully.*
-
 ## 🌱 What's Next?
 
 - Create a modern desktop interface with Tkinter
